@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rahulswain.me](https://rahul-dev-p.vercel.app">
+  <a href="https://rahul-dev-p.vercel.app">
     <img src="https://img.shields.io/badge/PORTFOLIO-0078D7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/rahul-swain-268484306/">
